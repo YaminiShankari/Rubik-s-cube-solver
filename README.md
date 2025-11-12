@@ -45,7 +45,7 @@ NOTE: The files in training_scripts were used for data collection, verification 
 To set up and run the project on your system:
 
 1️⃣ Clone the repository
-git clone https://github.com/YaminiShankari/RubiksCubeSolver.git
+git clone https://github.com/YaminiShankari/Rubik-s-cube-solver.git
 cd RubiksCubeSolver
 
 2️⃣ Install backend dependencies
